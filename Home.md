@@ -1,5 +1,10 @@
-# Welcome to the SimplyCode-RMIT.github.io wiki!
+# Welcome to the SimplyCode A3 project wiki!
 
-This is the project main Wiki.  Additional pages can be created as links from here.  I'll give everyone a help sheet as soon as I get the time to do so. 
+The wiki has been created here rather than with the StrollyPoly project so that it encompasses all team activities, and is closely associated with the website. As a team, we can all contribute information here.  New and current business will be added to this page.  Completed business moved to either the bottom of the page in date order or an archive page if the team prefers. Additional pages can be created as links from here.  Markup is as simple as selecting text and choosing an option from the toolbar, however it won't show until you either preview or save the page edit. The '?' icon will also tell you a little about each formatting option. _--SR_
 
-_--SR_
+
+***
+
+[[Meeting Info]]
+
+
