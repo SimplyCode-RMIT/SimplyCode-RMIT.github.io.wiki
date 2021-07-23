@@ -1,9 +1,7 @@
 # Meeting Info
-Date & Time: 22/07/2021 @ 18:00 AEST
-
-Attendees: Sean, Marius, Tiarna
-
-Apologies: Charles, Kiran
+* Date & Time: 22/07/2021 @ 18:00 AEST
+* Attendees: Sean, Marius, Tiarna
+* Apologies: Charles, Kiran
 
 # Agenda
 * Touch on outstanding issues from previous project
