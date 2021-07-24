@@ -35,7 +35,6 @@
     * Documentation tasks
     * Development tasks
 
-
 # Actions
 * Sean to configure GitHub before the Saturday Meeting
 * Sean to provide links to IBM Cloud instance and Trello via the Wiki
