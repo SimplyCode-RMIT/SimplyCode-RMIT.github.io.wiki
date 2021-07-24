@@ -1,9 +1,9 @@
-# Meeting Info
+## Meeting Info
 * Date/Time: 22/07/2021 @ 18:00 AEST
 * Attendees: Sean, Marius, Tiarna
 * Apologies: Charles, Kiran
 
-# Agenda
+## Agenda
 * Touch on outstanding issues from previous project
 * Touch on the project requirements document
 * Identify a couple of early tasks such as 
@@ -12,7 +12,7 @@
 * Introduce some tools for managing the project
 * Identify project development tools to start with
 
-# Minutes
+## Minutes
 * Discussed some A2 project housekeeping before submission
   * Complete Cybersecurity Essay
   * Finalise Website
@@ -35,7 +35,7 @@
     * Documentation tasks
     * Development tasks
 
-# Actions
+## Actions
 * Sean to configure GitHub before the Saturday Meeting
 * Sean to provide links to IBM Cloud instance and Trello via the Wiki
 * Sean to configure a project wiki
