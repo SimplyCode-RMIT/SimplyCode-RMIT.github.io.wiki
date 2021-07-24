@@ -41,7 +41,19 @@ https://web.microsoftstream.com/video/1a10d59a-edf3-4fa6-9581-993f6cde8968
 * Working and managing ourselves as a team
 
 ## Minutes
-* 
+* Discussed each of the Agenda items
+* Team management
+  * Worked well collaboratively in A2
+  * Decision making needs to be quicker than in A2
+  * Tasks need to be more granular - Cybersecurity essay rework showed how this can be done.
+* Sean will continue to facilitate meetings for the team
 
 ## Actions
-* 
+* Sean to complete setting up GitHub
+* Marius will configure SharePoint for A3 collaboration
+* Marius will port the website to the new repository
+* New documents to be created on SharePoint - All team members will contribute:
+  * Statements from each team member to capture what the project mission is
+  * List of potential risks and mitigations for this project
+  * Feature statements to assist with defining the minimum viable product
+* Team members need to decide their roles/titles
