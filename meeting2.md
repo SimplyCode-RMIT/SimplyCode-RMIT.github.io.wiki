@@ -1,7 +1,8 @@
 ## Meeting Info
 * Date/Time: 24/07/2021 @ 13:00 AEST
-* Attendees: 
-* Apologies: 
+* Attendees: Sean, Marius, Charles, Kiran, Tiarna
+* Apologies: None
+https://web.microsoftstream.com/video/1a10d59a-edf3-4fa6-9581-993f6cde8968
 
 ## Agenda
 * Specifications walk-through
