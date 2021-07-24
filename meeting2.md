@@ -37,7 +37,7 @@
     * Reading and review
     * Breakdown
     * Identify most immediate tasks to get done
-* Working as a team
+* Working and managing ourselves as a team
 
 ## Minutes
 * 
