@@ -1,8 +1,8 @@
 ## Meeting Info
 * Date/Time: 31/07/2021 @ 14:00 AEST
-* Attendees: 
-* Apologies: 
-
+* Attendees: San, Marius
+* Apologies: Tiarna, Charles, Kiran
+https://web.microsoftstream.com/video/8597c883-ff11-4b71-bd23-7f5b76d6ed33
 
 ## Agenda
 * Previous Meeting actions
@@ -15,8 +15,14 @@
 
 
 ## Minutes
-* 
+* Presented App features now nearly all defined as action-outcome-object statements
+* Discussed storyboarding for App design and program flow
+  * Captured in a Microsoft Whiteboard App via Teams
+* Discussed some ideas for the video presentation
+  * storyboard and script need to be defined and submitted in draft by next Saturday
 
 
 ## Actions
-* 
+* Storyboard and script outline urgently for the A5 presentation
+* Figma screen layouts and program flows
+* Complete any documentation tasks that are already clearly defined
