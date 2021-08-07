@@ -3,6 +3,8 @@
 * Attendees: Sean, Marius, Tiarna
 * Apologies: Charles, Kiran
 
+https://web.microsoftstream.com/video/badf3657-c6d7-4877-8495-55c02084bfb3
+
 ## Agenda
 * Touch on outstanding issues from previous project
 * Touch on the project requirements document
