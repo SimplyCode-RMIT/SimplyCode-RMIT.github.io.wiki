@@ -5,5 +5,5 @@
 | Meeting 3 | 29/07/2021 | [[Agenda\|meeting3]] | [Recording](https://web.microsoftstream.com/video/251fd535-6026-473a-ba28-89dea714bead) | [[Actions\|meeting3#Actions]] |
 | Seminar | 29/07/2021 | Feature Driven Planning | [Recording](https://web.microsoftstream.com/video/3f937687-65b7-4019-94ef-0dbda3221834) | |
 | Meeting 4 | 31/07/2021 | [[Agenda\|meeting4]] | [Recording](https://web.microsoftstream.com/video/8597c883-ff11-4b71-bd23-7f5b76d6ed33) | [[Actions\|meeting4#Actions]] |
-| Meeting 5 |  |  |  |  |
-| Meeting 6 |  |  |  |  |
+| Meeting 5 | 05/08/2021 | [[Agenda\|meeting5]] | [Recording]() | [[Actions\|meeting5#Actions]] |
+| Meeting 6 | 07/08/2021 | [[Agenda\|meeting6]] | [Recording]() | [[Actions\|meeting6#Actions]] |
