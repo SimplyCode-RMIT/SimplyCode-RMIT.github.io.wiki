@@ -1,6 +1,6 @@
 ## Meeting Info
 * Date/Time: 31/07/2021 @ 14:00 AEST
-* Attendees: San, Marius
+* Attendees: Sean, Marius
 * Apologies: Tiarna, Charles, Kiran
 
 https://web.microsoftstream.com/video/8597c883-ff11-4b71-bd23-7f5b76d6ed33
