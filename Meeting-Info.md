@@ -7,3 +7,4 @@
 | Meeting 4 | 31/07/2021 | [[Agenda\|meeting4]] | [Recording](https://web.microsoftstream.com/video/8597c883-ff11-4b71-bd23-7f5b76d6ed33) | [[Actions\|meeting4#Actions]] |
 | Meeting 5 | 05/08/2021 | [[Agenda\|meeting5]] | [Recording](https://web.microsoftstream.com/video/9814bb51-f1ff-4ca8-a7f0-83cb774f56a1) | [[Actions\|meeting5#Actions]] |
 | Meeting 6 | 07/08/2021 | [[Agenda\|meeting6]] | [Recording](https://web.microsoftstream.com/video/113c62b2-e04c-4ea3-a8cd-cd759ab529d3) | [[Actions\|meeting6#Actions]] |
+| Meeting 7 | 12/08/2021 | [[Agenda\|meeting7]] | [Recording](https://web.microsoftstream.com/video/022cb7c1-8cbb-4966-92dc-b81e627531da) | [[Actions\|meeting7#Actions]] |
