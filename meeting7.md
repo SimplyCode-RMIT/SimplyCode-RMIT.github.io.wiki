@@ -1,5 +1,5 @@
 ## Meeting Info
-* Date/Time: 12/08/2021 @ 16:00 AEST
+* Date/Time: 12/08/2021 @ 18:00 AEST
 * Attendees: Sean, Marius, Kiran
 * Apologies: Charles, Tiarna
 
