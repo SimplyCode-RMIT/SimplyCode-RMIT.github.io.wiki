@@ -10,7 +10,7 @@ https://rmiteduau.sharepoint.com/:v:/r/sites/COSC2452IntroToProgrammingSP22021/S
 
 ## Minutes
 * No meeting held last Saturday (21st)
-  * Gavee team a break and allow more time for other assignment submissions
+  * Gave team a break and allow more time for other assignment submissions
   * There was little new to discuss from the prior meeting
 * Team has been keeping each other well informed about ongoing progress
 * Review efforts have been going well
